@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ajay K – B.Tech Computer Science Student</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF1F6; --surface:#FFFFFF; --ink:#14213D; --muted:#4F5B76;
+  --accent:#2B4EFF; --accent-ink:#FFFFFF; --sun:#FFC857; --line:#C9D1E0;
+  --head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"DM Sans","Helvetica Neue",Arial,sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1626; --surface:#18223A; --ink:#E9EDF7; --muted:#A3AEC7;
+    --accent:#7C93FF; --accent-ink:#0F1626; --line:#2C3A5C;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F1626; --surface:#18223A; --ink:#E9EDF7; --muted:#A3AEC7;
+  --accent:#7C93FF; --accent-ink:#0F1626; --line:#2C3A5C;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
+
+header{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 0}
+.logo{font:800 1.25rem var(--head);text-decoration:none;letter-spacing:-.02em}
+nav{display:flex;gap:1.5rem}
+nav a{text-decoration:none;font-weight:500;color:var(--muted);padding:.25rem 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+nav a:hover{color:var(--ink);border-color:var(--accent)}
+
+.hero{padding:clamp(3rem,9vw,6.5rem) 0 clamp(3rem,7vw,5rem)}
+.hero h1{font:800 clamp(2.75rem,9vw,7rem)/.95 var(--head);letter-spacing:-.04em;margin:0 0 1.75rem;max-width:13ch}
+.hero h1 span{display:inline-block;background:var(--sun);color:#14213D;padding:0 .15em;transform:rotate(-1.5deg)}
+.hero p{max-width:36rem;font-size:1.25rem;color:var(--muted);margin:0 0 2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:999px;font-weight:500;text-decoration:none;border:2px solid var(--ink);transition:background .15s,color .15s}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{filter:brightness(1.1)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+
+section{padding:clamp(3rem,7vw,5.5rem) 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(1.75rem,4vw,2.5rem)/1.1 var(--head);letter-spacing:-.025em;margin:0 0 2.5rem}
+
+.about{display:grid;gap:3rem;grid-template-columns:1.2fr 1fr}
+.about p{margin:0 0 1.25rem;max-width:36rem}
+.facts{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.5rem;align-self:start}
+.facts h3{font:700 1.25rem var(--head);margin:0 0 1rem}
+.facts dl{margin:0;display:grid;gap:.9rem}
+.facts dt{font-size:.9rem;color:var(--muted)}
+.facts dd{margin:0;font-weight:500}
+
+.skills{display:grid;gap:1.5rem;grid-template-columns:repeat(3,1fr)}
+.skill-group h3{font:700 1.25rem var(--head);margin:0 0 .75rem;padding-bottom:.6rem;border-bottom:3px solid var(--sun)}
+.skill-group ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.skill-group li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;font-size:.95rem;font-weight:500}
+
+.work{display:grid;gap:2.5rem 1.5rem;grid-template-columns:repeat(2,1fr);align-items:start}
+.work-group{display:grid;gap:1.5rem}
+.work-head{padding-bottom:.9rem;border-bottom:3px solid var(--sun)}
+.work-head h3{font:700 1.375rem var(--head);letter-spacing:-.015em;margin:0 0 .25rem;display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.work-head h3 span{font:500 .9rem var(--body);letter-spacing:0;color:var(--muted);white-space:nowrap}
+.work-head p{margin:0;color:var(--muted);font-size:.95rem}
+.t5{background:#E4E9FF}
+.t5::before{content:"";position:absolute;inset:16% 12%;background:#14213D;border-radius:10px}
+.t5::after{content:"";position:absolute;left:20%;top:30%;width:30%;height:8%;background:#FFC857;border-radius:4px;box-shadow:0 22px 0 -1px #7C93FF,0 44px 0 -1px #7C93FF}
+.t6{background:#C9D1E0}
+.t6::before{content:"";position:absolute;inset:18% 12%;background:#fff;border-radius:8px;background-image:repeating-linear-gradient(180deg,transparent 0 22%,#C9D1E0 22% 24%)}
+.t6::after{content:"";position:absolute;left:12%;right:12%;top:18%;height:14%;background:#14213D;border-radius:8px 8px 0 0}
+.project{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:border-color .15s}
+.project:hover{border-color:var(--accent)}
+.thumb{aspect-ratio:16/9;position:relative;overflow:hidden}
+.t1{background:#2B4EFF}
+.t1::before{content:"";position:absolute;inset:14% 10% 0;background:#fff;border-radius:12px 12px 0 0;box-shadow:inset 0 14px 0 #E4E9FF}
+.t1::after{content:"";position:absolute;left:16%;top:38%;width:40%;height:10%;background:#14213D;border-radius:6px;box-shadow:0 28px 0 -2px #C9D1E0,0 52px 0 -2px #C9D1E0}
+.t2{background:#FFC857}
+.t2::before{content:"";position:absolute;width:46%;aspect-ratio:1;left:27%;top:20%;background:#14213D;border-radius:50%}
+.t2::after{content:"";position:absolute;width:22%;aspect-ratio:1;left:56%;top:52%;background:#2B4EFF;border-radius:50%;border:4px solid #FFC857}
+.t3{background:#14213D;background-image:repeating-linear-gradient(90deg,transparent 0 14%,#2C3A5C 14% 14.6%)}
+.t3::before{content:"";position:absolute;left:10%;right:10%;bottom:18%;height:38%;background:linear-gradient(to top right,transparent 49%,#FFC857 49% 53%,transparent 53%)}
+.t4{background:#7C93FF}
+.t4::before{content:"";position:absolute;left:8%;bottom:0;width:22%;height:58%;background:#14213D;border-radius:10px 10px 0 0;box-shadow:calc(100% + 1.2rem) 0 0 #fff,calc(200% + 2.4rem) 0 0 #FFC857}
+.info{padding:1.25rem 1.5rem 1.5rem}
+.info h3{font:700 1.375rem/1.2 var(--head);margin:0 0 .35rem;letter-spacing:-.015em}
+.info p{margin:0 0 .75rem;color:var(--muted)}
+.tags{font-size:.9rem;font-weight:500}
+
+.contact p{font-size:1.25rem;color:var(--muted);max-width:34rem;margin:0 0 1.5rem}
+.mail{font:800 clamp(1.4rem,5.5vw,3.25rem)/1.1 var(--head);letter-spacing:-.03em;text-decoration:none;border-bottom:4px solid var(--sun);word-break:break-word}
+.mail:hover{border-color:var(--accent)}
+.links{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:2rem;font-weight:500}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+
+@media (max-width:760px){
+  nav{gap:.9rem;font-size:.95rem}
+  .work,.skills,.about{grid-template-columns:1fr}
+  .about{gap:2rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="#top">Ajay K</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#languages">Languages</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <h1>Hi, I'm Ajay. I build <span>software</span> that works.</h1>
+      <p>Second-year B.Tech Computer Science and Engineering student at SRM Institute of Science and Technology, Ramapuram. I enjoy turning problems into clean, working code.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">View projects</a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
+    </div>
+
+    <section id="about">
+      <h2>About me</h2>
+      <div class="about">
+        <div>
+          <p>I'm a computer science student who learns best by building. My coursework gives me the fundamentals, and my own projects let me put them to use.</p>
+          <p>I'm looking for internships and hands-on projects where I can contribute, learn from experienced engineers and grow as a developer.</p>
+        </div>
+        <aside class="facts">
+          <h3>Education</h3>
+          <dl>
+            <div><dt>Degree</dt><dd>B.Tech, Computer Science and Engineering</dd></div>
+            <div><dt>University</dt><dd>SRM Institute of Science and Technology, Ramapuram</dd></div>
+            <div><dt>Current year</dt><dd>Second year</dd></div>
+            <div><dt>Location</dt><dd>Chennai, Tamil Nadu</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+
+    <section id="languages">
+      <h3>Languages known</h3>
+      <div class="languages">
+        <p>english</p>
+        <p>tamil</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul><li>C</li><li>Python</li><li>Java</li><li>SQL</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Web</h3>
+          <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Core subjects</h3>
+          <ul><li>Data structures</li><li>Algorithms</li><li>DBMS</li><li>Operating systems</li></ul>
+        </div>
+      </div>
+    </section>
+     <section id="projects">
+      <h2>Projects</h2>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="work">
+        <div class="work-group">
+        <div class="work-head">
+          <h3>Web Development <span>3 projects</span></h3>
+          <p>Responsive, interactive applications built for the browser.</p>
+        </div>
+        <a class="project" href="#contact">
+          <div class="thumb t1" role="img" aria-label="Illustration of a web app layout"></div>
+          <div class="info">
+            <h3>Student Task Manager</h3>
+            <p>A web app for tracking assignments and deadlines, with reminders and a weekly view.</p>
+            <span class="tags">HTML, CSS, JavaScript</span>
+          </div>
+        </a>
+        <a class="project" href="#contact">
+          <div class="thumb t4" role="img" aria-label="Bar shapes of different heights"></div>
+          <div class="info">
+            <h3>Algorithm Visualizer</h3>
+            <p>Step-by-step animations of sorting and searching algorithms to make them easier to learn.</p>
+            <span class="tags">JavaScript, Algorithms</span>
+          </div>
+        </a>
+        <a class="project" href="#contact">
+          <div class="thumb t5" role="img" aria-label="Illustration of a website page"></div>
+          <div class="info">
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive portfolio site with light and dark themes, built without frameworks.</p>
+            <span class="tags">HTML, CSS</span>
+          </div>
+        </a>
+        </div>
+        <div class="work-group">
+        <div class="work-head">
+          <h3>Data and Database Systems <span>3 projects</span></h3>
+          <p>Schema design, data management and analysis.</p>
+        </div>
+        <a class="project" href="#contact">
+          <div class="thumb t2" role="img" aria-label="Abstract circles"></div>
+          <div class="info">
+            <h3>Library Management Database</h3>
+            <p>A normalised database design for cataloguing, issuing and returning books.</p>
+            <span class="tags">SQL, DBMS</span>
+          </div>
+        </a>
+        <a class="project" href="#contact">
+          <div class="thumb t3" role="img" aria-label="Line chart on a grid"></div>
+          <div class="info">
+            <h3>Exploratory Data Analysis</h3>
+            <p>Cleaning, summarising and charting a public dataset to surface trends.</p>
+            <span class="tags">Python, Pandas, Matplotlib</span>
+          </div>
+        </a>
+        <a class="project" href="#contact">
+          <div class="thumb t6" role="img" aria-label="Illustration of a data table"></div>
+          <div class="info">
+            <h3>Student Result Management System</h3>
+            <p>A records system for storing marks, calculating grades and generating result reports.</p>
+            <span class="tags">Java, SQL</span>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <section id="contact" class="contact">
+      <h2>Get in touch</h2>
+      <p>I'm open to internships, collaborations and learning opportunities. Send me a message and I'll get back to you.</p>
+      <a class="mail" href="mailto:ajay.k@example.com">ajay.k@example.com</a>
+      <div class="links">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Resume</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Ajay K. B.Tech CSE, SRM Institute of Science and Technology, Ramapuram.</footer>
+</div>
+</body>
+</html>
