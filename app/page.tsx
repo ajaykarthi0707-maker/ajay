@@ -1,69 +1,341 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
+    <div className="wrap">
+
+      {/* HEADER */}
+      <header>
+        <a className="logo" href="#top">Ajay K</a>
+
+        <nav aria-label="Main">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#languages">Languages</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main id="top">
+
+        {/* HERO SECTION */}
+        <section className="hero">
+          <h1>
+            Hi, I'm Ajay. I build <span>software</span> that works.
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+
+          <p>
+            Second-year B.Tech Computer Science and Engineering student at
+            SRM Institute of Science and Technology, Ramapuram. I enjoy
+            turning problems into clean, working code.
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+
+          <div className="btns">
+            <a className="btn primary" href="#projects">
+              View projects
+            </a>
+
+            <a className="btn ghost" href="#contact">
+              Contact me
+            </a>
+          </div>
+        </section>
+
+        {/* ABOUT SECTION */}
+        <section id="about">
+          <h2>About Me</h2>
+
+          <div className="about">
+            <div>
+              <p>
+                I'm a computer science student who learns best by building.
+                My coursework gives me the fundamentals, and my own projects
+                let me put them to use.
+              </p>
+
+              <p>
+                I'm looking for internships and hands-on projects where I can
+                contribute, learn from experienced engineers and grow as a developer.
+              </p>
+            </div>
+
+            <aside className="facts">
+              <h3>Education</h3>
+
+              <dl>
+                <div>
+                  <dt>Degree</dt>
+                  <dd>B.Tech, Computer Science and Engineering</dd>
+                </div>
+
+                <div>
+                  <dt>University</dt>
+                  <dd>SRM Institute of Science and Technology, Ramapuram</dd>
+                </div>
+
+                <div>
+                  <dt>Current Year</dt>
+                  <dd>Second Year</dd>
+                </div>
+
+                <div>
+                  <dt>Location</dt>
+                  <dd>Chennai, Tamil Nadu</dd>
+                </div>
+              </dl>
+            </aside>
+          </div>
+        </section>
+
+        {/* LANGUAGES SECTION */}
+        <section id="languages">
+          <h2>Languages Known</h2>
+
+          <div className="languages">
+            <p>English</p>
+            <p>Tamil</p>
+          </div>
+        </section>
+
+        {/* SKILLS SECTION */}
+        <section id="skills">
+          <h2>Skills</h2>
+
+          <div className="skills">
+
+            <div className="skill-group">
+              <h3>Programming Languages</h3>
+              <ul>
+                <li>C</li>
+                <li>Python</li>
+                <li>Java</li>
+                <li>SQL</li>
+              </ul>
+            </div>
+
+            <div className="skill-group">
+              <h3>Web Technologies</h3>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+
+            <div className="skill-group">
+              <h3>Core Subjects</h3>
+              <ul>
+                <li>Data Structures</li>
+                <li>Algorithms</li>
+                <li>DBMS</li>
+                <li>Operating Systems</li>
+              </ul>
+            </div>
+
+          </div>
+        </section>
+
+        {/* PROJECTS SECTION */}
+        <section id="projects">
+          <h2>Projects</h2>
+
+          <div className="work">
+
+            {/* WEB DEVELOPMENT */}
+            <div className="work-group">
+
+              <div className="work-head">
+                <h3>
+                  Web Development <span>3 projects</span>
+                </h3>
+
+                <p>
+                  Responsive, interactive applications built for the browser.
+                </p>
+              </div>
+
+              {/* PROJECT 1 */}
+              <a className="project" href="#contact">
+                <div
+                  className="thumb t1"
+                  role="img"
+                  aria-label="Web application illustration"
+                ></div>
+
+                <div className="info">
+                  <h3>Student Task Manager</h3>
+                  <p>
+                    A web app for tracking assignments and deadlines,
+                    with reminders and a weekly view.
+                  </p>
+                  <span className="tags">
+                    HTML, CSS, JavaScript
+                  </span>
+                </div>
+              </a>
+
+              {/* PROJECT 2 */}
+              <a className="project" href="#contact">
+                <div
+                  className="thumb t4"
+                  role="img"
+                  aria-label="Bar chart illustration"
+                ></div>
+
+                <div className="info">
+                  <h3>Algorithm Visualizer</h3>
+                  <p>
+                    Step-by-step animations of sorting and searching
+                    algorithms to make them easier to learn.
+                  </p>
+                  <span className="tags">
+                    JavaScript, Algorithms
+                  </span>
+                </div>
+              </a>
+
+              {/* PROJECT 3 */}
+              <a className="project" href="#contact">
+                <div
+                  className="thumb t5"
+                  role="img"
+                  aria-label="Website illustration"
+                ></div>
+
+                <div className="info">
+                  <h3>Personal Portfolio Website</h3>
+                  <p>
+                    A responsive portfolio site with light and dark
+                    themes, built without frameworks.
+                  </p>
+                  <span className="tags">
+                    HTML, CSS
+                  </span>
+                </div>
+              </a>
+
+            </div>
+
+            {/* DATA AND DATABASE SYSTEMS */}
+            <div className="work-group">
+
+              <div className="work-head">
+                <h3>
+                  Data and Database Systems <span>3 projects</span>
+                </h3>
+
+                <p>
+                  Schema design, data management and analysis.
+                </p>
+              </div>
+
+              {/* PROJECT 4 */}
+              <a className="project" href="#contact">
+                <div
+                  className="thumb t2"
+                  role="img"
+                  aria-label="Abstract circles illustration"
+                ></div>
+
+                <div className="info">
+                  <h3>Library Management Database</h3>
+                  <p>
+                    A normalised database design for cataloguing,
+                    issuing and returning books.
+                  </p>
+                  <span className="tags">
+                    SQL, DBMS
+                  </span>
+                </div>
+              </a>
+
+              {/* PROJECT 5 */}
+              <a className="project" href="#contact">
+                <div
+                  className="thumb t3"
+                  role="img"
+                  aria-label="Line chart illustration"
+                ></div>
+
+                <div className="info">
+                  <h3>Exploratory Data Analysis</h3>
+                  <p>
+                    Cleaning, summarising and charting a public dataset
+                    to surface trends.
+                  </p>
+                  <span className="tags">
+                    Python, Pandas, Matplotlib
+                  </span>
+                </div>
+              </a>
+
+              {/* PROJECT 6 */}
+              <a className="project" href="#contact">
+                <div
+                  className="thumb t6"
+                  role="img"
+                  aria-label="Data table illustration"
+                ></div>
+
+                <div className="info">
+                  <h3>Student Result Management System</h3>
+                  <p>
+                    A records system for storing marks, calculating
+                    grades and generating result reports.
+                  </p>
+                  <span className="tags">
+                    Java, SQL
+                  </span>
+                </div>
+              </a>
+
+            </div>
+
+          </div>
+        </section>
+
+        {/* CONTACT SECTION */}
+        <section id="contact" className="contact">
+          <h2>Get in Touch</h2>
+
+          <p>
+            I'm open to internships, collaborations and learning
+            opportunities. Send me a message and I'll get back to you.
+          </p>
+
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            className="mail"
+            href="mailto:ajaykarthi7848@gmail.com"
           >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
+            ajaykarthi7848@gmail.com
           </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+
+          <div className="links">
+            <a
+              href="https://github.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+
+            <a
+              href="https://linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </section>
+
       </main>
+
+      {/* FOOTER */}
+      <footer>
+        © 2026 Ajay K. B.Tech CSE, SRM Institute of Science and Technology,
+        Ramapuram.
+      </footer>
+
     </div>
   );
 }
