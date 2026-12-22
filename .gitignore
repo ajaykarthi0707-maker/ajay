@@ -39,3 +39,22 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# python (in case a backend is added later)
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# secrets
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+service-account*.json
+
+# editor / OS
+.vscode/
+.idea/
+Thumbs.db

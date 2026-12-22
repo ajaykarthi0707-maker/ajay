@@ -1,3 +1,5 @@
+import About from "./components/About";
+
 export default function Home() {
   return (
     <div className="wrap">
@@ -40,51 +42,8 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ABOUT SECTION */}
-        <section id="about">
-          <h2>About Me</h2>
-
-          <div className="about">
-            <div>
-              <p>
-                I'm a computer science student who learns best by building.
-                My coursework gives me the fundamentals, and my own projects
-                let me put them to use.
-              </p>
-
-              <p>
-                I'm looking for internships and hands-on projects where I can
-                contribute, learn from experienced engineers and grow as a developer.
-              </p>
-            </div>
-
-            <aside className="facts">
-              <h3>Education</h3>
-
-              <dl>
-                <div>
-                  <dt>Degree</dt>
-                  <dd>B.Tech, Computer Science and Engineering</dd>
-                </div>
-
-                <div>
-                  <dt>University</dt>
-                  <dd>SRM Institute of Science and Technology, Ramapuram</dd>
-                </div>
-
-                <div>
-                  <dt>Current Year</dt>
-                  <dd>Second Year</dd>
-                </div>
-
-                <div>
-                  <dt>Location</dt>
-                  <dd>Chennai, Tamil Nadu</dd>
-                </div>
-              </dl>
-            </aside>
-          </div>
-        </section>
+        {/* ABOUT SECTION - IMPORTED COMPONENT */}
+        <About />
 
         {/* LANGUAGES SECTION */}
         <section id="languages">
@@ -153,7 +112,6 @@ export default function Home() {
                 </p>
               </div>
 
-              {/* PROJECT 1 */}
               <a className="project" href="#contact">
                 <div
                   className="thumb t1"
@@ -173,7 +131,6 @@ export default function Home() {
                 </div>
               </a>
 
-              {/* PROJECT 2 */}
               <a className="project" href="#contact">
                 <div
                   className="thumb t4"
@@ -193,7 +150,6 @@ export default function Home() {
                 </div>
               </a>
 
-              {/* PROJECT 3 */}
               <a className="project" href="#contact">
                 <div
                   className="thumb t5"
@@ -228,7 +184,6 @@ export default function Home() {
                 </p>
               </div>
 
-              {/* PROJECT 4 */}
               <a className="project" href="#contact">
                 <div
                   className="thumb t2"
@@ -248,7 +203,6 @@ export default function Home() {
                 </div>
               </a>
 
-              {/* PROJECT 5 */}
               <a className="project" href="#contact">
                 <div
                   className="thumb t3"
@@ -268,7 +222,6 @@ export default function Home() {
                 </div>
               </a>
 
-              {/* PROJECT 6 */}
               <a className="project" href="#contact">
                 <div
                   className="thumb t6"
