@@ -1,4 +1,8 @@
+import { Suspense } from "react";
 import About from "./components/About";
+import SectionError from "./components/SectionError";
+import SectionLoading from "./components/SectionLoading";
+import Skills from "./components/Skills";
 
 export default function Home() {
   return (
@@ -59,38 +63,12 @@ export default function Home() {
         <section id="skills">
           <h2>Skills</h2>
 
-          <div className="skills">
-
-            <div className="skill-group">
-              <h3>Programming Languages</h3>
-              <ul>
-                <li>C</li>
-                <li>Python</li>
-                <li>Java</li>
-                <li>SQL</li>
-              </ul>
-            </div>
-
-            <div className="skill-group">
-              <h3>Web Technologies</h3>
-              <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-              </ul>
-            </div>
-
-            <div className="skill-group">
-              <h3>Core Subjects</h3>
-              <ul>
-                <li>Data Structures</li>
-                <li>Algorithms</li>
-                <li>DBMS</li>
-                <li>Operating Systems</li>
-              </ul>
-            </div>
-
-          </div>
+          {/* Skills are read from PostgreSQL (see lib/portfolio.ts) */}
+          <SectionError section="skills">
+            <Suspense fallback={<SectionLoading />}>
+              <Skills />
+            </Suspense>
+          </SectionError>
         </section>
 
         {/* PROJECTS SECTION */}

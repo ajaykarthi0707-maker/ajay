@@ -1,41 +1,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap');
 
+/* One colour theme (dark blue) for every visitor, regardless of the
+   operating system's light/dark setting. */
 :root {
-  --bg: #38e421;
-  --surface: #FFFFFF;
-  --ink: #14213D;
-  --muted: #4F5B76;
-  --accent: #2B4EFF;
-  --accent-ink: #FFFFFF;
-  --sun: #FFC857;
-  --line: #e96624;
-
-  --head: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
-  --body: "DM Sans", "Helvetica Neue", Arial, sans-serif;
-
-  box-sizing: border-box;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0F1626;
-    --surface: #18223A;
-    --ink: #E9EDF7;
-    --muted: #A3AEC7;
-    --accent: #7C93FF;
-    --accent-ink: #0F1626;
-    --line: #2C3A5C;
-  }
-}
-
-:root[data-theme="light"] {
   --bg: #0F1626;
   --surface: #18223A;
   --ink: #E9EDF7;
   --muted: #A3AEC7;
   --accent: #7C93FF;
   --accent-ink: #0F1626;
+  --sun: #FFC857;
   --line: #2C3A5C;
+
+  --head: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --body: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+
+  box-sizing: border-box;
 }
 
 *, *::before, *::after {
