@@ -1,0 +1,62 @@
+{
+  "container": "portfolio-images",
+  "widths": [384, 640, 1080, 1920],
+  "images": [
+    {
+      "name": "hero-ai",
+      "file": "hero-ai.jpg",
+      "alt": "Large blue 3D letters spelling AI on a glowing digital background",
+      "position": "68% 50%",
+      "source": "https://images.unsplash.com/photo-1677442136019-21780ecad995"
+    },
+    {
+      "name": "about-workspace",
+      "file": "about-workspace.jpg",
+      "alt": "Laptop showing code on a desk next to a small plant",
+      "position": "45% 50%",
+      "source": "https://images.unsplash.com/photo-1587620962725-abab7fe55159"
+    },
+    {
+      "name": "project-task-manager",
+      "file": "project-task-manager.jpg",
+      "alt": "Laptop, open notebook and coffee mug on a desk",
+      "position": "40% 45%",
+      "source": "https://images.unsplash.com/photo-1501504905252-473c47e087f8"
+    },
+    {
+      "name": "project-algorithm-visualizer",
+      "file": "project-algorithm-visualizer.jpg",
+      "alt": "Colourful source code on a computer screen",
+      "position": "50% 50%",
+      "source": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6"
+    },
+    {
+      "name": "project-portfolio-website",
+      "file": "project-portfolio-website.jpg",
+      "alt": "HTML and SVG markup in a code editor",
+      "position": "50% 50%",
+      "source": "https://images.unsplash.com/photo-1542831371-29b0f74f9713"
+    },
+    {
+      "name": "project-library-database",
+      "file": "project-library-database.jpg",
+      "alt": "Rows of wooden library card-catalogue drawers",
+      "position": "50% 50%",
+      "source": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d"
+    },
+    {
+      "name": "project-data-analysis",
+      "file": "project-data-analysis.jpg",
+      "alt": "Analytics dashboard with line and bar charts on a laptop",
+      "position": "50% 40%",
+      "source": "https://images.unsplash.com/photo-1551288049-bebda4e38f71"
+    },
+    {
+      "name": "project-result-management",
+      "file": "project-result-management.jpg",
+      "alt": "Laptop displaying a dashboard of statistics and charts",
+      "position": "50% 40%",
+      "source": "https://images.unsplash.com/photo-1460925895917-afdab827c52f"
+    }
+  ]
+}
