@@ -1,8 +1,13 @@
 import { Suspense } from "react";
+import { portfolioImage } from "@/lib/images";
 import About from "./components/About";
+import BlobImage from "./components/BlobImage";
 import SectionError from "./components/SectionError";
 import SectionLoading from "./components/SectionLoading";
 import Skills from "./components/Skills";
+
+// Project cards are one column on phones, two (about 540px each) on desktop.
+const THUMB_SIZES = "(max-width: 760px) calc(100vw - 2.5rem), 540px";
 
 export default function Home() {
   return (
@@ -44,6 +49,14 @@ export default function Home() {
               Contact me
             </a>
           </div>
+
+          {/* Photos are served from Azure Blob Storage (see lib/images.ts) */}
+          <BlobImage
+            {...portfolioImage("hero-ai")}
+            frame="hero-media"
+            sizes="(max-width: 1140px) calc(100vw - 2.5rem), 1100px"
+            preload
+          />
         </section>
 
         {/* ABOUT SECTION - IMPORTED COMPONENT */}
@@ -91,11 +104,12 @@ export default function Home() {
               </div>
 
               <a className="project" href="#contact">
-                <div
-                  className="thumb t1"
-                  role="img"
-                  aria-label="Web application illustration"
-                ></div>
+                <div className="thumb t1">
+                  <BlobImage
+                    {...portfolioImage("project-task-manager")}
+                    sizes={THUMB_SIZES}
+                  />
+                </div>
 
                 <div className="info">
                   <h3>Student Task Manager</h3>
@@ -110,11 +124,12 @@ export default function Home() {
               </a>
 
               <a className="project" href="#contact">
-                <div
-                  className="thumb t4"
-                  role="img"
-                  aria-label="Bar chart illustration"
-                ></div>
+                <div className="thumb t4">
+                  <BlobImage
+                    {...portfolioImage("project-algorithm-visualizer")}
+                    sizes={THUMB_SIZES}
+                  />
+                </div>
 
                 <div className="info">
                   <h3>Algorithm Visualizer</h3>
@@ -129,11 +144,12 @@ export default function Home() {
               </a>
 
               <a className="project" href="#contact">
-                <div
-                  className="thumb t5"
-                  role="img"
-                  aria-label="Website illustration"
-                ></div>
+                <div className="thumb t5">
+                  <BlobImage
+                    {...portfolioImage("project-portfolio-website")}
+                    sizes={THUMB_SIZES}
+                  />
+                </div>
 
                 <div className="info">
                   <h3>Personal Portfolio Website</h3>
@@ -163,11 +179,12 @@ export default function Home() {
               </div>
 
               <a className="project" href="#contact">
-                <div
-                  className="thumb t2"
-                  role="img"
-                  aria-label="Abstract circles illustration"
-                ></div>
+                <div className="thumb t2">
+                  <BlobImage
+                    {...portfolioImage("project-library-database")}
+                    sizes={THUMB_SIZES}
+                  />
+                </div>
 
                 <div className="info">
                   <h3>Library Management Database</h3>
@@ -182,11 +199,12 @@ export default function Home() {
               </a>
 
               <a className="project" href="#contact">
-                <div
-                  className="thumb t3"
-                  role="img"
-                  aria-label="Line chart illustration"
-                ></div>
+                <div className="thumb t3">
+                  <BlobImage
+                    {...portfolioImage("project-data-analysis")}
+                    sizes={THUMB_SIZES}
+                  />
+                </div>
 
                 <div className="info">
                   <h3>Exploratory Data Analysis</h3>
@@ -201,11 +219,12 @@ export default function Home() {
               </a>
 
               <a className="project" href="#contact">
-                <div
-                  className="thumb t6"
-                  role="img"
-                  aria-label="Data table illustration"
-                ></div>
+                <div className="thumb t6">
+                  <BlobImage
+                    {...portfolioImage("project-result-management")}
+                    sizes={THUMB_SIZES}
+                  />
+                </div>
 
                 <div className="info">
                   <h3>Student Result Management System</h3>

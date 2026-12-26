@@ -1,3 +1,6 @@
+import { portfolioImage } from "@/lib/images";
+import BlobImage from "./BlobImage";
+
 export default function About() {
   return (
     <section id="about">
@@ -15,6 +18,12 @@ export default function About() {
             I'm looking for internships and hands-on projects where I can
             contribute, learn from experienced engineers and grow as a developer.
           </p>
+
+          <BlobImage
+            {...portfolioImage("about-workspace")}
+            frame="about-media"
+            sizes="(max-width: 760px) calc(100vw - 2.5rem), 576px"
+          />
         </div>
 
         <aside className="facts">

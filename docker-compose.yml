@@ -1,5 +1,7 @@
-# PostgreSQL only. The Next.js site runs on Windows with `npm run dev`.
-# Credentials come from .env.local (git-ignored); see .env.example.
+# Backing services only: PostgreSQL (Skills data) and Azurite (local Azure
+# Blob Storage for the site's photos). The Next.js site runs on Windows with
+# `npm run dev`. Postgres credentials come from .env.local (git-ignored);
+# see .env.example.
 services:
   postgres:
     image: postgres:latest
@@ -19,6 +21,29 @@ services:
       start_period: 10s
     restart: unless-stopped
 
+  # Azure Storage emulator, Blob service only. Photos are uploaded with
+  # `npm run images:upload` (see assets/images/README.md).
+  azurite:
+    image: mcr.microsoft.com/azure-storage/azurite:latest
+    container_name: portfolio-azurite
+    command: >-
+      azurite-blob --blobHost 0.0.0.0 --blobPort 10000
+      --location /data --skipApiVersionCheck
+    ports:
+      # Reachable from this computer only, not from the local network
+      - "127.0.0.1:10000:10000"
+    volumes:
+      - portfolio-azurite-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "nc -z 127.0.0.1 10000 || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+    restart: unless-stopped
+
 volumes:
   portfolio-postgres-data:
     name: portfolio-postgres-data
+  portfolio-azurite-data:
+    name: portfolio-azurite-data

@@ -484,6 +484,38 @@ h2 {
   border-radius: 8px 8px 0 0;
 }
 
+/* PHOTOS (served from Azure Blob Storage, see lib/images.ts) */
+
+.hero-media,
+.about-media {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.hero-media {
+  aspect-ratio: 21 / 9;
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+}
+
+.about-media {
+  aspect-ratio: 16 / 10;
+  max-width: 36rem;
+  margin-top: 1.75rem;
+}
+
+/* The photo sits above the CSS illustration, which shows if it can't load. */
+.thumb img {
+  z-index: 1;
+  transition: transform .4s ease;
+}
+
+.project:hover .thumb img {
+  transform: scale(1.04);
+}
+
 /* PROJECT INFORMATION */
 
 .info {
@@ -565,6 +597,10 @@ footer {
 
   .about {
     gap: 2rem;
+  }
+
+  .hero-media {
+    aspect-ratio: 4 / 3;
   }
 }
 
